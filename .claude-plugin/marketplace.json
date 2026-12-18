@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "ai-video-editor",
+  "owner": {
+    "name": "Rothian Digital"
+  },
+  "description": "Claude Code as a local, free video editor: cut, review by clicking frames, learn styles, export.",
+  "plugins": [
+    {
+      "name": "ai-video-editor",
+      "source": "./plugins/ai-video-editor",
+      "description": "Sets up a free local toolkit (video-use, FFmpeg, HyperFrames, Remotion, yt-dlp, earshot, local Whisper), learns editing styles from reference videos, edits footage, runs a click-a-frame review player whose notes become standing rules, and exports per platform. Includes a SaaS launch-trailer style.",
+      "version": "1.0.1",
+      "keywords": [
+        "video",
+        "editing",
+        "ffmpeg",
+        "reels",
+        "tiktok",
+        "shorts",
+        "launch-film",
+        "review"
+      ],
+      "category": "Design",
+      "license": "MIT"
+    }
+  ]
+}
